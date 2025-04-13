@@ -65,3 +65,7 @@
 
 ### **20.** *Highlight Mobs Preventing Sleep*
 * Mobs that prevent you from sleeping are now highlighted for 3s (default).
+
+### **21.** *Place Chest On Boat*
+* You can now place a chest on a boat by simply right clicking on it.
+* Compatible with CarryOn mod, you can carry a chest and right click on the boat to place it.
