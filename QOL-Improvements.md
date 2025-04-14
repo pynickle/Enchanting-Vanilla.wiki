@@ -69,3 +69,6 @@
 ### **21.** *Place Chest On Boat*
 * You can now place a chest on a boat by simply right clicking on it.
 * Compatible with CarryOn mod, you can carry a chest and right click on the boat to place it.
+
+### **22.** *NameTag Despawn*
+* Named monsters now don't despawn in peaceful mode.
