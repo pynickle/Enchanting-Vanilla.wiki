@@ -9,3 +9,9 @@
 
 ### **4.** *Longer Chat History*
 * Chat history now extends from the vanilla 100 to 4096 (configurable).
+
+### **5.** *Biome Title*
+* Entering a new biome now displays the biome title.
+* A cooldown can be set so that entering a new biome within a certain cooldown time will not show the title。
+* The position, color and size of the title can be configured.
+* You can choose to display the mod name, compatible with other mods.
