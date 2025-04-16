@@ -18,3 +18,7 @@
 * A cooldown can be set so that entering a new biome within a certain cooldown time will not show the title。
 * The position, color and size of the title can be configured.
 * You can choose to display the mod name, compatible with other mods.
+
+### **7.** *Faster Climbing*
+* The speed at which you climb the ladder now changes depending on your viewpoint orientation when you're on the ladder.
+* Speed multiplier, whether or not to enable faster upclimbing and downclimbing is configurable.
