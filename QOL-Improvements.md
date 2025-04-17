@@ -72,3 +72,6 @@
 
 ### **22.** *NameTag Despawn*
 * Named monsters now don't despawn in peaceful mode.
+
+### **23.** *Healing Campfire*
+* Players within a certain radius of a campfire now get the Regeneration effect.
