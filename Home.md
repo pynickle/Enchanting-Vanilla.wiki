@@ -12,7 +12,7 @@ It focuses on all-around optimization of the game experience, including not only
 
 ## Dependency
 
-The vast majority of the features are switchable, and you can easily configure them visually within the game by installing the optional dependency **"YetAnotherConfigLib"** mod
+The vast majority of the features are switchable, and you can easily configure them visually within the game by installing the required dependency **"YetAnotherConfigLib"** mod
 
 Configuration files are also available.
 
