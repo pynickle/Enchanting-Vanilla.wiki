@@ -84,3 +84,7 @@
 ### **25.** *Stackable Potion*
 * Potions can now be stacked up to 16.
 * Throwable potions now have a default 1s cooldown.
+
+### **26.** *Safe Harvest*
+* It stops you from destroying immature crops.
+* You can toggle the on/off state with the default H key, or just turn the feature off in the config.
