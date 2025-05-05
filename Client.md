@@ -22,3 +22,6 @@
 ### **7.** *Faster Climbing*
 * The speed at which you climb the ladder now changes depending on your viewpoint orientation when you're on the ladder.
 * Speed multiplier, whether or not to enable faster upclimbing and downclimbing is configurable.
+
+### **8.** *Axolotl Bucket Fix*
+* Now buckets containing different variants of axolotl display different textures.
