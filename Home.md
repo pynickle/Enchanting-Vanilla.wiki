@@ -22,14 +22,8 @@ This mod is actively being updated and more features will be added in the future
 
 **Currently in beta**
 
-## FAQ
-
-**Q: Are you going to migrate the mod to Fabric?**
-
-A: No plans for the time being.
-
 ## Version Support
 
-* **1.21.1 Neoforge: 0.2.0 (Active Updates)**
-* **1.21.4 Neoforge: unplanned**
-* **1.21.5 Neoforge: Consideration of future migration**
+* **1.21.1 Neoforge/Fabric: 0.5.1 (Active Updates)**
+* **1.21.4 Neoforge/Fabric: unplanned**
+* **1.21.5 Neoforge/Fabric: Consideration of future migration**
