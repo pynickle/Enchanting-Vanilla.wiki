@@ -60,30 +60,27 @@
 ### **18.** *Safe Lava Bucket*
 * Now you need to sneak in order to reclaim the lava with a bucket to prevent accidentally destroying the lava lake.
 
-### **19.** *Axolotl Bucket Fix*
-* Now buckets containing different variants of axolotl display different textures.
-
-### **20.** *Highlight Mobs Preventing Sleep*
+### **19.** *Highlight Mobs Preventing Sleep*
 * Mobs that prevent you from sleeping are now highlighted for 3s (default).
 
-### **21.** *Place Chest On Boat*
+### **20.** *Place Chest On Boat*
 * You can now place a chest on a boat by simply right clicking on it.
 * Compatible with CarryOn mod, you can carry a chest and right click on the boat to place it.
 
-### **22.** *NameTag Despawn*
+### **21.** *NameTag Despawn*
 * Named monsters now don't despawn in peaceful mode.
 
-### **23.** *Healing Campfire*
+### **22.** *Healing Campfire*
 * Players within a certain radius of a campfire now get the Regeneration effect.
 
-### **24.** *Right Click Harvest*
+### **23.** *Right Click Harvest*
 * Crops can now be harvested by right clicking.
 * Configurable if you need to hold a hoe or food exhaustion for each harvest.
 
-### **25.** *Harvest Xp*
+### **24.** *Harvest Xp*
 * Experience is now gained for harvesting crops.
 * Compatible with right-click harvesting.
 
-### **26.** *Stackable Potion*
+### **25.** *Stackable Potion*
 * Potions can now be stacked up to 16.
 * Throwable potions now have a default 1s cooldown.
