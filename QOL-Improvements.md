@@ -76,7 +76,7 @@
 ### **23.** *Healing Campfire*
 * Players within a certain radius of a campfire now get the Regeneration effect.
 
-### **24.** **Right Click Harvest*
+### **24.** *Right Click Harvest*
 * Crops can now be harvested by right clicking.
 * Configurable if you need to hold a hoe or food exhaustion for each harvest.
 
@@ -84,6 +84,6 @@
 * Experience is now gained for harvesting crops.
 * Compatible with right-click harvesting.
 
-### **26.** **Stackable Potion*
+### **26.** *Stackable Potion*
 * Potions can now be stacked up to 16.
 * Throwable potions now have a default 1s cooldown.
