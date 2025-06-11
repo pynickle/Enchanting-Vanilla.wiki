@@ -88,3 +88,6 @@
 ### **26.** *Safe Harvest*
 * It stops you from destroying immature crops.
 * You can toggle the on/off state with the default H key, or just turn the feature off in the config.
+
+### **27.** *Double Door*
+* You can open double doors with a single click.
