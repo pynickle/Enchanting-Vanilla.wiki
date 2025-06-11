@@ -25,3 +25,9 @@
 
 ### **8.** *Axolotl Bucket Fix*
 * Now buckets containing different variants of axolotl display different textures.
+
+### **9.** *Chat History Retention*
+* Now, quitting the world and server will not clear the chat history.
+
+### **10.** *Chat Up*
+* When you have armor value, the chat bar will move up ten pixels to avoid overlapping with the armor value display.
