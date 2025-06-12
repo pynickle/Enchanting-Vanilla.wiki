@@ -97,3 +97,6 @@
 
 ### **29.** *Stonecutter Damage*
 * Players standing on the stonecutter will continue to take damage.
+
+### **30.** *Glowing TorchFlower*
+* The torchflower now glows.
