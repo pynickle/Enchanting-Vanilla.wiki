@@ -91,3 +91,6 @@
 
 ### **27.** *Double Door*
 * You can open double doors with a single click.
+
+### **28.** *Broken Lead*
+* Now, players will be alerted when the lead breaks.
