@@ -94,3 +94,6 @@
 
 ### **28.** *Broken Lead*
 * Now, players will be alerted when the lead breaks.
+
+### **29.** *Stonecutter Damage*
+* Players standing on the stonecutter will continue to take damage.
