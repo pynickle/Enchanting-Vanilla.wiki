@@ -106,3 +106,6 @@
 
 ### **32.** *Bush Protection*
 * Now you can walk through the sweet berry bushes wearing leggings without getting hurt.
+
+### **33.** *Throwable Fire Charge*
+* Fire charge can now be thrown directly with a right-click.
