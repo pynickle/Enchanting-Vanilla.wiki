@@ -100,3 +100,6 @@
 
 ### **30.** *Glowing TorchFlower*
 * The torchflower now glows.
+
+### **31.** *Sticky Piston*
+* Right-click the piston with the slime ball to obtain sticky piston.
