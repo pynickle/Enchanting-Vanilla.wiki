@@ -103,3 +103,6 @@
 
 ### **31.** *Sticky Piston*
 * Right-click the piston with the slime ball to obtain sticky piston.
+
+### **32.** *Bush Protection*
+* Now you can walk through the sweet berry bushes wearing leggings without getting hurt.
