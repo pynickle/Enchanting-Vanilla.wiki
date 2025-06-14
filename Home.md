@@ -2,7 +2,7 @@
 
 ### Welcome to the Enchanting-Vanilla wiki!
 
-中文 README & Wiki：[README-CN](https://github.com/pynickle/Enchanting-Vanilla/blob/master/README-CN.md)
+中文 README & Wiki：[README-CN](https://github.com/pynickle/Enchanting-Vanilla-Architectury/blob/master/README-CN.md)
 
 ## Description
 
