@@ -26,7 +26,7 @@ This mod is actively being updated and more features will be added in the future
 
 ## Version Support
 
-* **1.21.1 Neoforge/Fabric: 0.11.0 (Active Updates)**
+* **1.21.1 Neoforge/Fabric: 1.1.1 (Synced With 1.21.5)**
 * **1.21.4 Neoforge/Fabric: unplanned**
-* **1.21.5 Neoforge/Fabric: Consideration of future migration**
+* **1.21.5 Neoforge/Fabric: 2.0.1 (Active Updates)**
 
