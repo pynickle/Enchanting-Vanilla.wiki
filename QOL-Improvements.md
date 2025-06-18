@@ -109,3 +109,6 @@
 
 ### **33.** *Throwable Fire Charge*
 * Fire charge can now be thrown directly with a right-click.
+
+### **34.** *Forced Fuels*
+* Items now have a tag called “forced_fuels” that forces them into the furnace's fuel slot even if they have a recipe for smelting.
